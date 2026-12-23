@@ -1,0 +1,37 @@
+# Rehace la guia cada cuatro horas (la de Pluto solo llega a unas 15 horas vista) y la deja en la rama «guia», siempre con
+# un solo commit: el repositorio no crece.
+name: guia
+on:
+  schedule:
+    - cron: '17 */4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['guia/*.py', 'guia/listas/**', '.github/workflows/guia.yml']
+permissions:
+  contents: write
+concurrency:
+  group: guia
+defaults:
+  run:
+    working-directory: guia
+jobs:
+  guia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/cache@v6
+        with:
+          path: guia/copia
+          key: copia-${{ github.run_id }}
+          restore-keys: copia-
+      - run: for f in pruebas/prueba_*.py; do python3 "$f"; done
+      - run: python3 fichero_guia.py --sale guia.xml.gz --copia copia
+      - name: publicar
+        run: |
+          mkdir sale && mv guia.xml.gz sale/ && cd sale
+          git init -q -b guia
+          git add guia.xml.gz
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "Guia"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" guia
