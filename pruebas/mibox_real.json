@@ -1,0 +1,715 @@
+{
+ "_que": "El estado real de una Mi Box S (MIBOX4, Android 9, PI.3933) antes de limpiarla, para el adb de mentira: sus 90 paquetes, como estaban. El numero de serie, las rutas de instalacion y las fechas son inventados.",
+ "props": {
+  "ro.boot.serialno": "10000000000001",
+  "ro.build.characteristics": "default",
+  "ro.build.display.id": "PI.3933 release-keys",
+  "ro.build.fingerprint": "Xiaomi/oneday/oneday:9/PI/3933:user/release-keys",
+  "ro.build.version.release": "9",
+  "ro.build.version.sdk": "28",
+  "ro.build.version.security_patch": "2021-07-05",
+  "ro.hardware": "amlogic",
+  "ro.product.brand": "Xiaomi",
+  "ro.product.device": "oneday",
+  "ro.product.manufacturer": "Xiaomi",
+  "ro.product.model": "MIBOX4",
+  "ro.product.name": "oneday",
+  "ro.serialno": "10000000000001",
+  "sys.boot_completed": "1"
+ },
+ "webview": "com.google.android.webview",
+ "pid": "3188",
+ "aparatos": [
+  "192.0.2.10:5555 device product:oneday model:MIBOX4 device:oneday transport_id:1"
+ ],
+ "ajustes": {
+  "global": {
+   "bluetooth_on": "1",
+   "device_name": "MIBOX4",
+   "send_action_app_error": "1"
+  },
+  "secure": {
+   "default_input_method": "com.google.android.inputmethod.latin/com.android.inputmethod.latin.LatinIME",
+   "screensaver_components": "com.google.android.backdrop/.Backdrop",
+   "upload_log_pref": "1"
+  }
+ },
+ "logcat": "01-01 10:44:05.217  5885  5902 E AndroidRuntime: Process: com.mitv.download.service, PID: 5885\n01-01 10:44:07.777  5885  5902 E AndroidRuntime: Process: com.mitv.download.service, PID: 5885\n01-01 11:14:08.416  5885  5902 E AndroidRuntime: Process: com.mitv.download.service, PID: 5885\n",
+ "procesos_de": {
+  "tv.alphonso.alphonso_eula": [
+   "tv.alphonso.alphonsoBackgroundService"
+  ],
+  "mitv.service": [
+   "xiaomi.tvservice"
+  ],
+  "com.google.android.gms": [
+   "com.google.android.gms",
+   "com.google.android.gms.persistent",
+   "com.google.process.gservices"
+  ]
+ },
+ "por_red": true,
+ "paquetes": {
+  "android": {
+   "ruta": "/system/framework/framework-res.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000
+  },
+  "android.autoinstalls.config.xiaomi.mibox3": {
+   "ruta": "/data/app/android.autoinstalls.config.xiaomi.mibox3-G_-FOc83IuFeXVBIFmHg9g==/base.apk",
+   "sistema": false,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "android.autoinstalls.config.xioami.mibox3": {
+   "ruta": "/system/app/PlayAutoInstallConfig/PlayAutoInstallConfig.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "ar.tvplayer.tv": {
+   "ruta": "/data/app/ar.tvplayer.tv-5Kdin4tUtliWNygQ-a6bbw==/base.apk",
+   "sistema": false,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "com.amazon.amazonvideo.livingroom": {
+   "ruta": "/system/app/primevideo/primevideo.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": false,
+   "instalador": ""
+  },
+  "com.android.backupconfirm": {
+   "ruta": "/system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.bluetooth": {
+   "ruta": "/system/app/Bluetooth/Bluetooth.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.camera2": {
+   "ruta": "/system/app/Camera2/Camera2.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.captiveportallogin": {
+   "ruta": "/system/app/CaptivePortalLogin/CaptivePortalLogin.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.certinstaller": {
+   "ruta": "/system/app/CertInstaller/CertInstaller.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.companiondevicemanager": {
+   "ruta": "/system/app/CompanionDeviceManager/CompanionDeviceManager.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.cts.ctsshim": {
+   "ruta": "/system/app/CtsShimPrebuilt/CtsShimPrebuilt.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.cts.priv.ctsshim": {
+   "ruta": "/system/priv-app/CtsShimPrivPrebuilt/CtsShimPrivPrebuilt.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.defcontainer": {
+   "ruta": "/system/priv-app/DefaultContainerService/DefaultContainerService.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.dreams.basic": {
+   "ruta": "/system/app/BasicDreams/BasicDreams.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.externalstorage": {
+   "ruta": "/system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.htmlviewer": {
+   "ruta": "/system/app/HTMLViewer/HTMLViewer.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.inputdevices": {
+   "ruta": "/system/priv-app/InputDevices/InputDevices.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.keychain": {
+   "ruta": "/system/app/KeyChain/KeyChain.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.location.fused": {
+   "ruta": "/system/priv-app/FusedLocation/FusedLocation.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.onetimeinitializer": {
+   "ruta": "/system/priv-app/OneTimeInitializer/OneTimeInitializer.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.pacprocessor": {
+   "ruta": "/system/app/PacProcessor/PacProcessor.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.printspooler": {
+   "ruta": "/system/app/PrintSpooler/PrintSpooler.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.calendar": {
+   "ruta": "/system/priv-app/CalendarProvider/CalendarProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.contacts": {
+   "ruta": "/system/priv-app/ContactsProvider/ContactsProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.downloads": {
+   "ruta": "/system/priv-app/DownloadProvider/DownloadProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.media": {
+   "ruta": "/system/priv-app/MediaProvider/MediaProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.settings": {
+   "ruta": "/system/priv-app/SettingsProvider/SettingsProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.tv": {
+   "ruta": "/system/priv-app/TvProvider/TvProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.providers.userdictionary": {
+   "ruta": "/system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.proxyhandler": {
+   "ruta": "/system/priv-app/ProxyHandler/ProxyHandler.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.se": {
+   "ruta": "/system/app/SecureElement/SecureElement.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1068,
+   "fijo": true
+  },
+  "com.android.settings.intelligence": {
+   "ruta": "/system/priv-app/SettingsIntelligence/SettingsIntelligence.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.sharedstoragebackup": {
+   "ruta": "/system/priv-app/SharedStorageBackup/SharedStorageBackup.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.shell": {
+   "ruta": "/system/priv-app/Shell/Shell.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.statementservice": {
+   "ruta": "/system/priv-app/StatementService/StatementService.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.systemui": {
+   "ruta": "/system/priv-app/SystemUI/SystemUI.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.tv.settings": {
+   "ruta": "/system/priv-app/TvSettings/TvSettings.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "home": -1000,
+   "uid": 1000
+  },
+  "com.android.vending": {
+   "ruta": "/data/app/com.android.vending-taXFywLKCceExdiBYOLsJA==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "com.android.vpndialogs": {
+   "ruta": "/system/priv-app/VpnDialogs/VpnDialogs.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.android.wallpaperbackup": {
+   "ruta": "/system/app/WallpaperBackup/WallpaperBackup.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.droidlogic": {
+   "ruta": "/vendor/priv-app/droidlogic-res/droidlogic-res.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000,
+   "fijo": true
+  },
+  "com.droidlogic.ble": {
+   "ruta": "/vendor/overlay/BlueOverlay/BlueOverlay.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.droidlogic.overlay": {
+   "ruta": "/vendor/overlay/DroidOverlay.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.apps.mediashell": {
+   "ruta": "/data/app/com.google.android.apps.mediashell-mvxq1KjWqfNrxIZv82D4Ig==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.backdrop": {
+   "ruta": "/data/app/com.google.android.backdrop-lpcRKNpmjGH5GlGuIBARQw==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.backuptransport": {
+   "ruta": "/system/priv-app/GoogleBackupTransport/GoogleBackupTransport.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.ext.services": {
+   "ruta": "/system/priv-app/GoogleExtServices/GoogleExtServices.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.ext.shared": {
+   "ruta": "/system/app/GoogleExtShared/GoogleExtShared.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.feedback": {
+   "ruta": "/system/priv-app/GoogleFeedback/GoogleFeedback.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.gms": {
+   "ruta": "/data/app/com.google.android.gms-96o0ghX11Wb55MqGD0dCCQ==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.gsf": {
+   "ruta": "/system/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.inputmethod.latin": {
+   "ruta": "/data/app/com.google.android.inputmethod.latin-cp9f0bzpTahhfyGNpAKzyA==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "ime": true
+  },
+  "com.google.android.katniss": {
+   "ruta": "/data/app/com.google.android.katniss-N_aEK4iHw3vwfDM7uvBV4Q==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.marvin.talkback": {
+   "ruta": "/data/app/com.google.android.marvin.talkback-eMiIhvlok9TCjv9D-40tMA==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.onetimeinitializer": {
+   "ruta": "/system/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.packageinstaller": {
+   "ruta": "/system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.partnersetup": {
+   "ruta": "/system/priv-app/GooglePartnerSetup/GooglePartnerSetup.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.play.games": {
+   "ruta": "/system/app/PlayGamesPano/PlayGamesPano.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": false,
+   "instalador": ""
+  },
+  "com.google.android.speech.pumpkin": {
+   "ruta": "/system/app/Pumpkin/Pumpkin.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.sss.authbridge": {
+   "ruta": "/system/priv-app/SssAuthbridgePrebuilt/SssAuthbridgePrebuilt.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.syncadapters.calendar": {
+   "ruta": "/system/app/GoogleCalendarSyncAdapter/GoogleCalendarSyncAdapter.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.syncadapters.contacts": {
+   "ruta": "/system/app/GoogleContactsSyncAdapter/GoogleContactsSyncAdapter.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.tts": {
+   "ruta": "/data/app/com.google.android.tts-pu89O-NuO_805aWsLlvnnQ==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.tungsten.setupwraith": {
+   "ruta": "/data/app/com.google.android.tungsten.setupwraith-sCgnjzIppILKIqOUD2ZRqA==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.tv": {
+   "ruta": "/data/app/com.google.android.tv-SEQAWDdHUBnuUCUDS1AkTg==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "com.google.android.tv.bugreportsender": {
+   "ruta": "/system/app/BugReportSender/BugReportSender.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.tv.frameworkpackagestubs": {
+   "ruta": "/system/app/FrameworkPackageStubs/FrameworkPackageStubs.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.google.android.tv.remote.service": {
+   "ruta": "/data/app/com.google.android.tv.remote.service-OwECpQYLoll1MwtX_EZ0YQ==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "ime": true
+  },
+  "com.google.android.tvlauncher": {
+   "ruta": "/data/app/com.google.android.tvlauncher-7NPxCDP6WStzKN6Lls4IFA==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "home": 5
+  },
+  "com.google.android.tvrecommendations": {
+   "ruta": "/data/app/com.google.android.tvrecommendations-P_kkUrfyVlKeD-Zb-Esk5A==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.videos": {
+   "ruta": "/system/app/VideosPano/VideosPano.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": false,
+   "instalador": ""
+  },
+  "com.google.android.webview": {
+   "ruta": "/data/app/com.google.android.webview-dcLteR1RoHzXtfAFANKWsg==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending"
+  },
+  "com.google.android.youtube.tv": {
+   "ruta": "/system/app/YouTubeLeanback/YouTubeLeanback.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": false,
+   "instalador": ""
+  },
+  "com.google.android.youtube.tvmusic": {
+   "ruta": "/data/app/com.google.android.youtube.tvmusic-yXBcXVmq-ISfbiOUPsH42Q==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "com.mitv.download.service": {
+   "ruta": "/system/app/DownloadService/DownloadService.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000
+  },
+  "com.mitv.milinkservice": {
+   "ruta": "/system/priv-app/MiLink/MiLink.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000
+  },
+  "com.mitv.tvhome.atv": {
+   "ruta": "/system/priv-app/TvHome/TvHome.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": false,
+   "instalador": ""
+  },
+  "com.mitv.tvhome.michannel": {
+   "ruta": "/system/priv-app/MiChannel/MiChannel.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.mitv.tvhome.mitvplus": {
+   "ruta": "/data/app/com.mitv.tvhome.mitvplus-9wkFyowwvw-bP-Zm-9zJ5Q==/base.apk",
+   "sistema": false,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true,
+   "apks": [
+    "/data/app/com.mitv.tvhome.mitvplus-9wkFyowwvw-bP-Zm-9zJ5Q==/base.apk",
+    "/data/app/com.mitv.tvhome.mitvplus-9wkFyowwvw-bP-Zm-9zJ5Q==/split_config.es.apk",
+    "/data/app/com.mitv.tvhome.mitvplus-9wkFyowwvw-bP-Zm-9zJ5Q==/split_config.xhdpi.apk"
+   ],
+   "uid": 10065
+  },
+  "com.mitv.videoplayer": {
+   "ruta": "/system/priv-app/videoplayer/videoplayer.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.miui.tv.analytics": {
+   "ruta": "/system/app/MiTVBiAnalytics/MiTVBiAnalytics.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.netflix.ninja": {
+   "ruta": "/data/app/com.netflix.ninja-8Z9ipDiRX7ecJWVOQLSHTw==/base.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "com.xiaomi.android.tvsetup.partnercustomizer": {
+   "ruta": "/system/priv-app/MiTvSetupCustomizer/MiTvSetupCustomizer.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000,
+   "fijo": true
+  },
+  "com.xiaomi.mitv.res": {
+   "ruta": "/system/app/mitv-framework-res/mitv-framework-res.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "com.xiaomi.mitv.updateservice": {
+   "ruta": "/system/priv-app/updateservice/updateservice.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000
+  },
+  "com.xm.webcontent": {
+   "ruta": "/vendor/app/mitvwebview/mitvwebview.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": ""
+  },
+  "mitv.service": {
+   "ruta": "/system/app/TvService/TvService.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 1000,
+   "fijo": true
+  },
+  "org.videolan.vlc": {
+   "ruta": "/data/app/org.videolan.vlc-Su0yV_J4_Pe_o6vWROIzMw==/base.apk",
+   "sistema": false,
+   "presente": true,
+   "activo": true,
+   "instalador": "com.android.vending",
+   "icono": true
+  },
+  "tv.alphonso.alphonso_eula": {
+   "ruta": "/system/priv-app/AlphonsoEULA/AlphonsoEULA.apk",
+   "sistema": true,
+   "presente": true,
+   "activo": true,
+   "instalador": "",
+   "uid": 10022
+  }
+ }
+}
