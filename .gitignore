@@ -1,0 +1,9 @@
+# lo propio de cada casa: numeros de serie, ajustes y APK de los aparatos, y las notas
+copias/
+LEEME.md
+guia_tv.py
+pruebas/prueba_guia.py
+# adb, que se baja de la web de Google
+herramientas/
+__pycache__/
+.DS_Store

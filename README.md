@@ -1,4 +1,9 @@
-# Guía de TV para la Xiaomi Mi Box
+# Xiaomi Mi Box: guía de TV y limpieza
+
+- **[Guía de TV](#guía-de-tv)** para TiviMate: un solo fichero con la programación, que se rehace solo.
+- **[Limpieza](LIMPIEZA.md)** de una Mi Box S: quita la publicidad y lo que sobra, sin root y con vuelta atrás.
+
+## Guía de TV
 
 Una sola guía de TV (XMLTV) para TiviMate, hecha con varias guías públicas. GitHub la rehace cada cuatro horas y la deja aquí:
 
@@ -10,7 +15,7 @@ En TiviMate: Ajustes > EPG > Fuentes de EPG > Añadir fuente, y esa dirección.
 
 Aquí solo hay horarios de programas: ni canales, ni emisiones, ni listas de reproducción. Cómo se hace, en [`guia/`](guia).
 
-## De dónde sale
+### De dónde sale
 
 Gracias a quienes hacen y publican estas guías. Los datos son suyos y de las cadenas:
 
