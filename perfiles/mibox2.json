@@ -1,0 +1,34 @@
+{
+ "nombre": "mibox2",
+ "que": "Mi Box S: Netflix, YouTube, Prime Video y lo instalado a mano",
+ "columna": "mibox",
+ "solo_en": [
+  "oneday"
+ ],
+ "probado_en": "PI.3933",
+ "apps_instaladas": "dejar",
+ "se_quedan": [
+  "com.netflix.ninja",
+  "com.google.android.youtube.tv",
+  "com.amazon.amazonvideo.livingroom"
+ ],
+ "se_quitan": [],
+ "ajustes": [
+  {
+   "ns": "secure",
+   "clave": "screensaver_components",
+   "valor": "com.android.dreams.basic/.Colors",
+   "que": "salvapantallas de colores de Android en vez del de fotos de Google, que se quita",
+   "si_se_quita": [
+    "com.google.android.backdrop"
+   ]
+  }
+ ],
+ "a_mano": [
+  "Play Store > tu perfil > Ajustes > Actualizar apps automaticamente > No actualizar: asi lo desactivado no vuelve a crecer y la tienda deja de gastar en segundo plano. Las apps se actualizan entonces a mano desde la tienda.",
+  "Ajustes > Preferencias del dispositivo > Pantalla de inicio > Personalizar canales: apaga «Mi Box Recommends» y las filas que no quieras ver.",
+  "Ajustes > Preferencias del dispositivo > Uso y diagnostico: apagalo. Y en Informacion > Informacion legal > Anuncios: restablece el ID de publicidad e inhabilita la personalizacion de anuncios.",
+  "Despues de iniciar sesion en Google, o pasados unos dias, repite «comprueba»: la tienda puede reactivar algo de lo quitado.",
+  "Al acabar del todo: Ajustes > Preferencias del dispositivo > Opciones para desarrolladores > Depuracion USB, apagada. Mientras esta encendida, adb queda abierto en la red de casa y el puerto USB de la caja no da corriente (ni pendrive, ni teclado, ni red por cable)."
+ ]
+}

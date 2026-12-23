@@ -1,0 +1,18 @@
+{
+ "nombre": "tv",
+ "que": "Xiaomi TV: Netflix y lo instalado a mano (sin probar en ninguna tele)",
+ "columna": "tv",
+ "solo_en": [],
+ "apps_instaladas": "dejar",
+ "se_quedan": [
+  "com.netflix.ninja"
+ ],
+ "se_quitan": [],
+ "ajustes": [],
+ "a_mano": [
+  "Ajustes > Preferencias del dispositivo > Pantalla de inicio > Personalizar canales, si sale: apaga la fila de recomendados de Xiaomi y las que no quieras ver.",
+  "Ajustes > Preferencias del dispositivo > Uso y diagnostico: apagalo. Y en Informacion > Informacion legal > Anuncios: restablece el ID de publicidad e inhabilita la personalizacion de anuncios.",
+  "Repite «comprueba» pasados unos dias: el actualizador de Xiaomi, si se ha quedado, puede reponer PatchWall y Xiaomi TV+.",
+  "Al acabar del todo: Depuracion USB apagada en Opciones para desarrolladores. Con ella encendida adb queda abierto en la red de casa."
+ ]
+}
