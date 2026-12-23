@@ -1,0 +1,627 @@
+{
+"_nota": "Canales que no salen por el nombre: {nombre exacto: [[fuente, guia], ...]}; null, si no tiene guia fiable en ningun sitio",
+"DAZN MOTO GP HD": [
+[
+"dobleM",
+"DAZN MotoGP"
+]
+],
+"DAZN MOTO GP SD": [
+[
+"dobleM",
+"DAZN MotoGP"
+]
+],
+"DAZN LALIGA 3 HD": [
+[
+"dobleM",
+"DAZN LaLiga 3"
+]
+],
+"DAZN LALIGA 4 HD": [
+[
+"dobleM",
+"DAZN LaLiga 4"
+]
+],
+"Dazn La Liga 5 HD": [
+[
+"dobleM",
+"DAZN LaLiga 5"
+]
+],
+"DAZN RALLY TV 4K": [
+[
+"dobleM",
+"DE | Rally TV"
+]
+],
+"ESPORT3 CAT HD": [
+[
+"dobleM",
+"Esport 3"
+]
+],
+"BEIN SPORTS ñ FHD": [
+[
+"dobleM",
+"beIN SPORTS en español"
+]
+],
+"beIN SPORTS EN ESPANOL HD": [
+[
+"dobleM",
+"beIN SPORTS en español"
+]
+],
+"TRACE SPORT + STARS": [
+[
+"dobleM",
+"TRACE Sports Stars"
+]
+],
+"Betis FC FHD": [
+[
+"dobleM",
+"Betis TV"
+]
+],
+"LaLiga TV Hypermotion 4 4K": [
+[
+"dobleM",
+"LaLiga TV Hypermotion 4"
+]
+],
+"LaLiga TV Hypermotion 4 SD": [
+[
+"dobleM",
+"LaLiga TV Hypermotion 4"
+]
+],
+"M+LaLigaTV 5 SD": [
+[
+"dobleM",
+"M+ LaLiga 5"
+]
+],
+"M+LaLigaTV 5 4k": [
+[
+"dobleM",
+"M+ LaLiga 5"
+]
+],
+"M+LaLigaTV 6 SD": [
+[
+"dobleM",
+"M+ LaLiga 6"
+]
+],
+"LIGA DE CAMPEONES 2 BAR [720 - HEVC]": [
+[
+"dobleM",
+"M+ Liga de Campeones 2"
+]
+],
+"ESPN 1 FHD COL": [
+[
+"Colombia",
+"ESPN"
+]
+],
+"ESPN 2 FHD COL": [
+[
+"Colombia",
+"ESPN 2"
+]
+],
+"ESPN 3 FHD COL": [
+[
+"Colombia",
+"ESPN 3"
+]
+],
+"ESPN XTRA HD COL": [
+[
+"Colombia",
+"ESPN 4"
+]
+],
+"M+ Por Movistar 4K": [
+[
+"dobleM",
+"Movistar Plus"
+]
+],
+"M+ Por Movistar HD": [
+[
+"dobleM",
+"Movistar Plus"
+]
+],
+"M+ Por Movistar SD": [
+[
+"dobleM",
+"Movistar Plus"
+]
+],
+"WARNER BROS 4K": [
+[
+"dobleM",
+"Warner TV"
+]
+],
+"WARNER BROS SD": [
+[
+"dobleM",
+"Warner TV"
+]
+],
+"BBC Drama HD": [
+[
+"dobleM",
+"BBC Series"
+]
+],
+"Thriller-Terror Por M+ 4K": [
+[
+"dobleM",
+"M+ Thriller"
+]
+],
+"A3CINE HD": [
+[
+"dobleM",
+"Atrescine"
+]
+],
+"EITB Basque": [
+[
+"dobleM",
+"etb2ON"
+]
+],
+"ETB SAT CANAL VASCO": [
+[
+"dobleM",
+"etb2ON"
+]
+],
+"ETB Basque": [
+[
+"dobleM",
+"etb2ON"
+]
+],
+"CASTILLA LA MANCHA": [
+[
+"dobleM",
+"CMM TV"
+]
+],
+"Onetoro TV 4K": [
+[
+"dobleM",
+"Onetoro"
+]
+],
+"Onetoro TV HD": [
+[
+"dobleM",
+"Onetoro"
+]
+],
+"Onetoro TV SD": [
+[
+"dobleM",
+"Onetoro"
+]
+],
+"TELEMADRID FHD TDT": [
+[
+"dobleM",
+"Telemadrid"
+]
+],
+"TELEMADRID HD TDT": [
+[
+"dobleM",
+"Telemadrid"
+]
+],
+"IBERALIA ORIGINAL 4K": [
+[
+"dobleM",
+"Iberalia TV"
+]
+],
+"IBERALIA 100/100 CAZA 4K": [
+[
+"dobleM",
+"Iberalia caza"
+]
+],
+"NATURE TIME ES": [
+[
+"dobleM",
+"NatureTime"
+]
+],
+"GOURMET": [
+[
+"Colombia",
+"El Gourmet"
+]
+],
+"FOOD  NETWORK": [
+[
+"Colombia",
+"Food Network"
+]
+],
+"MOTOR VISION TV": [
+[
+"dobleM",
+"Motorvision"
+]
+],
+"Canal Decasa 4K": [
+[
+"dobleM",
+"AMC Living"
+]
+],
+"Canal Decasa HD": [
+[
+"dobleM",
+"AMC Living"
+]
+],
+"SANGE FRIA": [
+[
+"dobleM",
+"Sangre Fría"
+]
+],
+"EURONEWS EN ESPANOL HD": [
+[
+"dobleM",
+"EuroNews"
+]
+],
+"EURONEWS EN ESPANOL SD": [
+[
+"dobleM",
+"EuroNews"
+]
+],
+"FRANCE24 EN ESPAÑOL 4K": [
+[
+"SamsungTV",
+"FRANCE 24 FAST"
+],
+[
+"Tivify",
+"France 24 ES"
+]
+],
+"RT EN VIVO": [
+[
+"Venezuela",
+"RUSSIA TODAY.ve"
+]
+],
+"DISCOVERY KIDS FHD": [
+[
+"Colombia",
+"Discovery Kids"
+]
+],
+"CARTOON NETWORK EN ESPAÑOL": [
+[
+"Colombia",
+"Cartoon Network"
+]
+],
+"Disney Junior 4K": [
+[
+"dobleM",
+"Disney Channel"
+]
+],
+"Disney Junior SD": [
+[
+"dobleM",
+"Disney Channel"
+]
+],
+"RITMOSON HD": [
+[
+"Mexico",
+"Canal Telehit Música"
+]
+],
+"CLASICA HD": [
+[
+"dobleM",
+"Classica"
+]
+],
+"CLASICA SD": [
+[
+"dobleM",
+"Classica"
+]
+],
+"MEZZO LIVE 4K M": [
+[
+"dobleM",
+"Mezzo Live"
+]
+],
+"MEZZO LIVE HD M": [
+[
+"dobleM",
+"Mezzo Live"
+]
+],
+"INTERECONOMIA": [
+[
+"dobleM",
+"El Toro TV"
+]
+],
+"SOLIDARIA TV HD": [
+[
+"dobleM",
+"Solidaria TV España"
+]
+],
+"CANAL CANARIAS": [
+[
+"dobleM",
+"TV Canaria"
+]
+],
+"Punt Global": [
+[
+"dobleM",
+"À Punt"
+]
+],
+"GCM TV": [
+[
+"dobleM",
+"GCM"
+]
+],
+"France 24 ES": [
+[
+"SamsungTV",
+"FRANCE 24 FAST"
+],
+[
+"Tivify",
+"France 24 ES"
+]
+],
+"TRT World": [
+[
+"Turquia",
+"TRT World HD"
+]
+],
+"TRT Arabi": [
+[
+"Turquia",
+"TRT ARABI"
+]
+],
+"OAN Plus": [
+[
+"Roku",
+"OAN Plus"
+]
+],
+"AWE Plus": [
+[
+"EEUU",
+"AWE Plus"
+]
+],
+"Vive Kanal D Drama": [
+[
+"Roku",
+"Kanal D Drama"
+]
+],
+"Adventure Sports TV": [
+[
+"SamsungIT",
+"Adventure Sports TV"
+]
+],
+"Al Jazeera Arabic": [
+[
+"AlJazeera",
+"AlJazeera Arabic"
+]
+],
+"Newsmax TV": [
+[
+"PlexTV",
+"NEWSMAX"
+]
+],
+"TV Ripoll": null,
+"9 La Loma TV": null,
+"Onda Algeciras": [
+[
+"dobleM",
+"Onda Algeciras TV"
+]
+],
+"DW English": [
+[
+"dobleM",
+"Deutsche W"
+]
+],
+"Fashion TV": [
+[
+"dobleM",
+"Fashion TV (Rakuten TV)"
+]
+],
+"UFC HD": null,
+"Canal Parlamento": null,
+"Canal Maga": null,
+"[ZAP] 24H TV3": [
+[
+"dobleM",
+"24 Horas"
+]
+],
+"[ZAP] ASTRESERIES": [
+[
+"dobleM",
+"Atreseries"
+]
+],
+"[ZAP] DKISS": [
+[
+"dobleM",
+"DKISS"
+]
+],
+"[ZAP] DEPELICULAS": [
+[
+"dobleM",
+"DePelícula"
+]
+],
+"[ZAP] HOLLIWOOD": [
+[
+"dobleM",
+"Canal Hollywood"
+]
+],
+"[ZAP] INTERECOMONIA": [
+[
+"dobleM",
+"El Toro TV"
+]
+],
+"[ZAP] EXTREMADURA": [
+[
+"dobleM",
+"Canal Extremadura SAT"
+]
+],
+"[ZAP] GALICIA": [
+[
+"dobleM",
+"TVG"
+]
+],
+"[ZAP] TELENOVELAS": [
+[
+"dobleM",
+"Global Telenovelas"
+]
+],
+"[ZAP] DISCOVERY CHANNEL": [
+[
+"dobleM",
+"Discovery"
+]
+],
+"[ZAP] 7RM": [
+[
+"dobleM",
+"La 7 Murcia"
+]
+],
+"[ZAP] BOM": [
+[
+"dobleM",
+"BOM Cine"
+]
+],
+"[ZAP] CLAN TV": [
+[
+"dobleM",
+"Clan"
+]
+],
+"[ZAP] CASTILLA LA MANCHA": [
+[
+"dobleM",
+"CMM TV"
+]
+],
+"[ZAP] ENDFAMILIA": [
+[
+"dobleM",
+"VinTV"
+]
+],
+"[ZAP] TELEDEPORTE HD": [
+[
+"dobleM",
+"Teledeporte"
+]
+],
+"[ZAP] TENDENCIAS": [
+[
+"dobleM",
+"Global Tendencias"
+]
+],
+"[ZAP] TOROLE": [
+[
+"dobleM",
+"Torolé TV"
+]
+],
+"[ZAP] PARAMOUNT CHANNEL": [
+[
+"dobleM",
+"Squirrel 2"
+]
+],
+"[ZAP] GOL TV": [
+[
+"dobleM",
+"Veo7"
+]
+],
+"[ZAP] BIENVIAJE": [
+[
+"dobleM",
+"AMC Western"
+]
+],
+"DAZN F1 BAR [720- HEVC]": [
+[
+"dobleM",
+"DAZN F1"
+]
+],
+"NHK World": [
+[
+"dobleM",
+"NHK WORLD"
+]
+],
+"Coraz": [
+[
+"OpenEPG",
+"Corazón"
+]
+],
+"[ZAP] MTV 80S": null,
+"[ZAP] MTV HITS": null,
+"[ZAP] VH1": null,
+"MTV 00s": null,
+"[ZAP] LIBERTADDIGITAL": null
+}
