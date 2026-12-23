@@ -1,0 +1,2210 @@
+{
+ "_que": "Que hacer con cada paquete en cada perfil (columna): quitar, dejar o proteger. Esta hecha con los datos de las listas publicas de limpieza de Android TV (la base es cleanyourtv), cruzados y revisados; los textos son propios. Creditos, en LIMPIEZA.md. Lo de fabrica que no esta aqui se deja como esta. De cada paquete: «que» es; «nota», lo que se dice siempre; «si_quita», lo que pasa al quitarlo; «si_queda», por que o con que coste se queda (las tres pueden llevar el nombre de un perfil detras: si_queda_mibox). «aunque_instalada»: viene de fabrica aunque llegara por la tienda, asi que se quita tambien donde lo instalado a mano se deja, y se desactiva en vez de desinstalarse.",
+ "paquetes": {
+  "android": {
+   "que": "Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "android.autoinstalls.config.xiaomi.mibox3": {
+   "que": "Instalador automatico de apps de socios (copia llegada por la tienda)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true,
+   "si_quita": "se desactiva en vez de desinstalarse: desinstalada, la tienda puede volver a traerla"
+  },
+  "android.autoinstalls.config.xioami.mibox3": {
+   "que": "Instalador automatico de apps de socios",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "ar.tvplayer.tv": {
+   "que": "TiviMate",
+   "grupo": "Tus apps",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "nota": "nunca se toca: desinstalarla borraria listas, guia y ajustes"
+  },
+  "com.amazon.amazonvideo.livingroom": {
+   "que": "Prime Video",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "si_quita": "el boton Prime del mando ya no la abre"
+  },
+  "com.android.backupconfirm": {
+   "que": "Confirmacion de copias de seguridad",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.bluetooth": {
+   "que": "Bluetooth: el mando",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.camera2": {
+   "que": "Camara (la caja no tiene)",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.captiveportallogin": {
+   "que": "Inicio de sesion en Wi-Fi con portal",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.certinstaller": {
+   "que": "Certificados (Wi-Fi)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.companiondevicemanager": {
+   "que": "Emparejado de accesorios",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.cts.ctsshim": {
+   "que": "Pieza de pruebas vacia",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.cts.priv.ctsshim": {
+   "que": "Pieza de pruebas vacia",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.defcontainer": {
+   "que": "Ayudante de instalacion de apps",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.dreams.basic": {
+   "que": "Salvapantallas basico de Android (colores)",
+   "grupo": "Salvapantallas",
+   "mibox": "proteger",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda_mibox": "es el que se pone si estaba el de Google"
+  },
+  "com.android.externalstorage": {
+   "que": "Almacenamiento y USB",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.htmlviewer": {
+   "que": "Visor de paginas (licencias en Ajustes)",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.inputdevices": {
+   "que": "Teclas del mando",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.keychain": {
+   "que": "Almacen de claves",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.location.fused": {
+   "que": "Ubicacion: sin ella Android no arranca",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.onetimeinitializer": {
+   "que": "Ayudante del primer arranque",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.pacprocessor": {
+   "que": "Proxy",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.printspooler": {
+   "que": "Cola de impresion",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.providers.calendar": {
+   "que": "Almacen del calendario",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.providers.contacts": {
+   "que": "Almacen de contactos",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.providers.downloads": {
+   "que": "Descargas",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.media": {
+   "que": "Biblioteca de medios (VLC)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.settings": {
+   "que": "Almacen de ajustes",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.tv": {
+   "que": "Canales y guia (TiviMate)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.userdictionary": {
+   "que": "Diccionario del teclado",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.proxyhandler": {
+   "que": "Proxy",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.se": {
+   "que": "Elemento seguro",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.settings.intelligence": {
+   "que": "Busqueda dentro de Ajustes",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.sharedstoragebackup": {
+   "que": "Copia del almacenamiento",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.shell": {
+   "que": "Consola de ADB: la via para deshacer",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.statementservice": {
+   "que": "Verificacion de enlaces de apps",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.systemui": {
+   "que": "Interfaz del sistema",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.settings": {
+   "que": "Ajustes",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.vending": {
+   "que": "Google Play Store",
+   "grupo": "Apps de fabrica",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "alto",
+   "si_queda_mibox": "por ella se actualizan las apps (con el perfil mibox, TiviMate y VLC). Arranca sola tras cada encendido y es lo que mas gasta de lo que queda: quitale la actualizacion automatica (ver «A mano»)",
+   "si_queda": "por ella se actualizan Netflix y tus apps"
+  },
+  "com.android.vpndialogs": {
+   "que": "Dialogo de permiso de VPN",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.wallpaperbackup": {
+   "que": "Copia del fondo de pantalla",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.droidlogic": {
+   "que": "Amlogic: piezas del chip",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.ble": {
+   "que": "Amlogic: Bluetooth del mando",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.overlay": {
+   "que": "Amlogic: ajustes del chip",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.apps.mediashell": {
+   "que": "Chromecast integrado",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_quita": "deja de poderse enviar desde el movil a la caja",
+   "si_queda": "por el se envia video desde el movil a la tele"
+  },
+  "com.google.android.backdrop": {
+   "que": "Salvapantallas de Google con fotos de internet",
+   "grupo": "Salvapantallas",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_quita": "si es el que esta puesto, antes se cambia al de colores de Android"
+  },
+  "com.google.android.backuptransport": {
+   "que": "Copia de seguridad en Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.ext.services": {
+   "que": "Servicios de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.ext.shared": {
+   "que": "Biblioteca de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.feedback": {
+   "que": "Envio de informes de fallos a Google",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.gms": {
+   "que": "Servicios de Google Play",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.gsf": {
+   "que": "Marco de servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.inputmethod.latin": {
+   "que": "Teclado en pantalla (Gboard)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.katniss": {
+   "que": "Asistente de Google y busqueda por voz",
+   "grupo": "Voz y asistente",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_quita": "ya no se puede hablar al mando, ni para pedir algo al asistente ni para buscar con la voz"
+  },
+  "com.google.android.marvin.talkback": {
+   "que": "TalkBack, lector de pantalla",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "si_quita": "solo se pierde el lector de pantalla para personas ciegas; si esta encendido, no se quita"
+  },
+  "com.google.android.onetimeinitializer": {
+   "que": "Ayudante del primer arranque de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.packageinstaller": {
+   "que": "Instalador de paquetes",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.partnersetup": {
+   "que": "Configuracion de socios de Google (atribucion)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "orden": 90,
+   "si_quita": "va el ultimo: si Play Store o la cuenta de Google fallaran despues, es lo primero que hay que reactivar"
+  },
+  "com.google.android.play.games": {
+   "que": "Google Play Juegos",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.speech.pumpkin": {
+   "que": "Reconocimiento de voz sin conexion",
+   "grupo": "Voz y asistente",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "nota": "va con el asistente"
+  },
+  "com.google.android.sss.authbridge": {
+   "que": "Inicio de sesion en Google desde el movil",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.syncadapters.calendar": {
+   "que": "Sincronizacion del calendario de Google",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.syncadapters.contacts": {
+   "que": "Sincronizacion de contactos de Google",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.tts": {
+   "que": "Voz sintetica de Google",
+   "grupo": "Voz y asistente",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "no gasta mientras nadie la usa y Ajustes la abre"
+  },
+  "com.google.android.tungsten.setupwraith": {
+   "que": "Asistente de configuracion: es el dueno de la Wi-Fi guardada",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.tv": {
+   "que": "Live Channels (canales en directo de Google)",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_quita": "el boton Live del mando abrira Google Play",
+   "si_queda": "en una tele da las entradas HDMI y la antena"
+  },
+  "com.google.android.tv.bugreportsender": {
+   "que": "Envio de informes de errores de Android TV",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.tv.frameworkpackagestubs": {
+   "que": "Avisos de «no disponible»",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.tv.remote.service": {
+   "que": "Mando desde el movil (app Google TV)",
+   "grupo": "Enviar desde el movil",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "si_queda": "es la via de rescate si falla el mando; en Android 12 y en Google TV ademas empareja el mando"
+  },
+  "com.google.android.tvlauncher": {
+   "que": "Pantalla de inicio de Android TV: es la unica",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.tvrecommendations": {
+   "que": "Recomendaciones y filas patrocinadas de la pantalla de inicio",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "orden": 80,
+   "si_quita": "pueden quedar filas grises vacias en el inicio; sin el, el inicio no ensena el aviso «hay que iniciar sesion» de Google: si Play Store pide autenticacion, reactivarlo, iniciar sesion y volver a desactivarlo"
+  },
+  "com.google.android.videos": {
+   "que": "Google Play Peliculas",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.webview": {
+   "que": "WebView: paginas dentro de las apps",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.youtube.tv": {
+   "que": "YouTube",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.youtube.tvmusic": {
+   "que": "YouTube Music",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.mitv.download.service": {
+   "que": "Descargas del actualizador de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "va con el actualizador",
+   "orden": 2,
+   "riesgo_tv": "alto",
+   "si_queda": "va con el actualizador: mientras sigan vivos pueden reponer PatchWall y Xiaomi TV+"
+  },
+  "com.mitv.milinkservice": {
+   "que": "MiLink / Mi Cast: enviar desde moviles Xiaomi",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_quita": "deja de poderse enviar pantalla desde un movil Xiaomi"
+  },
+  "com.mitv.tvhome.atv": {
+   "que": "PatchWall, el inicio con publicidad de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "nota": "en una tele donde PatchWall sea el inicio no se quita",
+   "riesgo_tv": "alto"
+  },
+  "com.mitv.tvhome.michannel": {
+   "que": "Mi Channel: filas de Xiaomi en la pantalla de inicio",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.mitv.tvhome.mitvplus": {
+   "que": "Xiaomi TV+: canales con publicidad y sus filas",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true,
+   "si_quita": "se desactiva en vez de desinstalarse, para que la tienda no la vuelva a traer; si el mando tiene boton Xiaomi TV+, deja de abrirla"
+  },
+  "com.mitv.videoplayer": {
+   "que": "Reproductor de video de Xiaomi (lo usa MiLink)",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_quita": "para abrir videos hace falta otro reproductor, como VLC"
+  },
+  "com.miui.tv.analytics": {
+   "que": "Telemetria de Xiaomi: lee registros y uso de apps",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.netflix.ninja": {
+   "que": "Netflix",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "proteger",
+   "riesgo": "bajo",
+   "si_quita": "arranca sola y ocupa unos 110 MB; el boton Netflix del mando ya no la abre"
+  },
+  "com.xiaomi.android.tvsetup.partnercustomizer": {
+   "que": "Personalizacion de Xiaomi: emparejar el mando, sus botones directos y la fila «Mi Box Recommends»",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "si_queda": "sin ella no se puede volver a emparejar el mando desde su pantalla; su fila de recomendados se oculta a mano (ver «A mano»)"
+  },
+  "com.xiaomi.mitv.res": {
+   "que": "Recursos del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.xiaomi.mitv.updateservice": {
+   "que": "Actualizador de Xiaomi (firmware y PatchWall); consulta a Xiaomi cada hora",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "orden": 1,
+   "riesgo_tv": "alto",
+   "si_quita_mibox": "va el primero: en una Mi Box S con Android 9 repuso PatchWall a los 3 minutos. Coste: sin actualizaciones de firmware hasta reactivarlo",
+   "si_quita": "va el primero: si sigue vivo repone PatchWall y Xiaomi TV+. Riesgo: en un panel MiTV-MSSP3 la tele se reiniciaba sola con el desactivado y hubo que reactivarlo; si pasa, «deshace». Coste: sin actualizaciones de firmware hasta reactivarlo (en las teles con Google TV el firmware lo actualiza otro paquete)",
+   "si_queda": "mientras siga vivo puede reponer PatchWall y Xiaomi TV+: repite «comprueba» pasados unos dias"
+  },
+  "com.xm.webcontent": {
+   "que": "Paginas promocionales de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "mitv.service": {
+   "que": "Servicio de TV de Xiaomi (mando, encendido, clave de Netflix)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "si_queda": "sin el los ajustes se cuelgan. Sigue apuntando la app en uso y puede enviarlo a Xiaomi (other.tv.global.mi.com): eso solo se corta bloqueando esa direccion en el router"
+  },
+  "org.videolan.vlc": {
+   "que": "VLC",
+   "grupo": "Tus apps",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "nota": "nunca se toca"
+  },
+  "tv.alphonso.alphonso_eula": {
+   "que": "Alphonso: reconoce lo que se ve en pantalla para publicidad",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.statistic": {
+   "que": "Estadisticas de uso de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.tvqs.overseas": {
+   "que": "Envio de registros y fallos a Xiaomi (TV Quality Service)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "si_quita": "en algun modelo lleva tambien el panel de ajustes rapidos: comprueba que el boton de ajustes del mando sigue abriendolo"
+  },
+  "com.xiaomi.tvqs.overseas.y24": {
+   "que": "Envio de registros a Xiaomi (firmware de 2024)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "en algunas teles es tambien el panel de ajustes rapidos"
+  },
+  "com.xiaomi.tvqs": {
+   "que": "Envio de registros a Xiaomi (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.miui.analytics": {
+   "que": "Telemetria de MIUI (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.miui.misightservice": {
+   "que": "Diagnostico remoto de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "solo hay una prueba corta sin el"
+  },
+  "com.miui.systemAdSolution": {
+   "que": "Motor de anuncios de Xiaomi (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.xiaomi.mitv.advertise": {
+   "que": "Anuncios de Xiaomi (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.xiaomi.mitv.tvpush.tvpushservice": {
+   "que": "Avisos y anuncios que Xiaomi envia a la tele (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.xiaomi.mitv.detection": {
+   "que": "Diagnostico de Xiaomi, con anuncios y seguimiento",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.duokan.videodaily": {
+   "que": "Videos promocionales de Xiaomi (firmware chino)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.xiaomi.tv.recommend": {
+   "que": "Recomendaciones de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.mitv.tvhome.oemtab": {
+   "que": "Pestana de Xiaomi con anuncios en el inicio de Google TV",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio"
+  },
+  "com.xiaomi.floatingframe": {
+   "que": "Avisos promocionales flotantes de Xiaomi",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "si_quita": "en una Mi TV 4A tiene permiso sobre las entradas de la tele: comprueba que el HDMI se sigue viendo"
+  },
+  "com.xiaomi.mitv.tvmanager": {
+   "que": "Limpiador de Xiaomi (TV Manager)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "si_quita": "una tele con Android 9 se encendia sola con este y otro paquete desactivados: si pasa, es lo primero que hay que reactivar"
+  },
+  "com.glance.tv": {
+   "que": "Glance: noticias y anuncios",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "co.sensara.tv.mitv": {
+   "que": "Guia de TV con recomendaciones patrocinadas",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "co.sensara.tv.mitv.res": {
+   "que": "Recursos de la guia patrocinada",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "android.autoinstalls.config.google.gtvpai": {
+   "que": "Instalador automatico de apps de socios (Google TV)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true
+  },
+  "android.autoinstalls.config.soc.amlogic": {
+   "que": "Instalador automatico de apps de socios (chip Amlogic)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true
+  },
+  "android.autoinstalls.config.xiaomi.amelie": {
+   "que": "Instalador automatico de apps de socios (teles Xiaomi con MediaTek)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true
+  },
+  "android.autoinstalls.config.xioami.dangal": {
+   "que": "Instalador automatico de apps de socios (teles Xiaomi con Amlogic)",
+   "grupo": "Xiaomi: publicidad, telemetria y su actualizador",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "aunque_instalada": true
+  },
+  "com.xiaomi.mibox.gamecenter": {
+   "que": "Centro de juegos de Xiaomi",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.mimusic2": {
+   "que": "Musica de Xiaomi",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.mitv.handbook": {
+   "que": "Manual de la tele",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.mitv.manualhelp": {
+   "que": "Ayuda y manual de la tele",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomo.tv.milegal": {
+   "que": "Textos legales de Xiaomi",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.smarthome.tv.global4": {
+   "que": "Mi Home en la tele",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "si_quita": "los aparatos de Mi Home dejan de verse en la tele"
+  },
+  "com.xiaomi.amazon.alexa": {
+   "que": "Alexa en la tele",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.mitv.gallery": {
+   "que": "Galeria de fotos de Xiaomi",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo",
+   "si_quita": "en algun modelo abre las fotos de un USB"
+  },
+  "com.mitv.toolhouse": {
+   "que": "Herramientas de Xiaomi (medidor de red)",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "fusion.android.tv.demo": {
+   "que": "Demostracion para tiendas",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.mitv.mediaexplorer": {
+   "que": "Explorador de USB de Xiaomi",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_queda": "abre los videos y las fotos de un USB; con VLC u otro reproductor instalado se puede quitar"
+  },
+  "com.mitv.tvlock": {
+   "que": "Bloqueo paterno de los canales en directo",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_queda": "no gasta si no se usa"
+  },
+  "com.google.android.leanbacklauncher.recommendations": {
+   "que": "Filas de recomendaciones del inicio antiguo",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.tv.feedbackconsent": {
+   "que": "Permiso para enviar datos de uso a Google",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.adservices.api": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.google.android.adservices.api": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.google.android.ext.adservices.api": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.android.federatedcompute.services": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.google.android.federatedcompute": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.android.ondevicepersonalization.services": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.google.android.ondevicepersonalization.services": {
+   "que": "Publicidad personalizada de Android (Privacy Sandbox)",
+   "grupo": "Google: recomendaciones, informes y sincronizacion",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "medio",
+   "nota": "probado poco tiempo y en una sola tele"
+  },
+  "com.google.android.apps.tachyon": {
+   "que": "Google Duo / Meet",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.music": {
+   "que": "Google Play Music (cerrada)",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "air.com.vudu.air.DownloaderTablet": {
+   "que": "Vudu",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.antena3.atresplayer.tv": {
+   "que": "Atresplayer",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.apple.atve.androidtv.appletv": {
+   "que": "Apple TV",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.cbs.ott": {
+   "que": "Paramount+",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.dazn": {
+   "que": "DAZN",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.disney.disneyplus": {
+   "que": "Disney+",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.youtube.tvkids": {
+   "que": "YouTube Kids",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.hulu.livingroomplus": {
+   "que": "Hulu",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.nousguide.android.rbtv": {
+   "que": "Red Bull TV",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.pandora.android.atv": {
+   "que": "Pandora",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.showtime.standalone": {
+   "que": "Showtime",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.sling": {
+   "que": "Sling TV",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.teatrix.player": {
+   "que": "Teatrix",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.wbd.hbomax": {
+   "que": "HBO Max",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.wbd.stream": {
+   "que": "Max",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "tv.freetv.androidtv": {
+   "que": "FreeTV",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.tcl.browser": {
+   "que": "Navegador de TCL",
+   "grupo": "Apps de fabrica",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.egg": {
+   "que": "Huevo de pascua de Android",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.gallery3d": {
+   "que": "Galeria basica de Android",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.health.connect.backuprestore": {
+   "que": "Copia de los datos de salud (Health Connect)",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.healthconnect.controller": {
+   "que": "Datos de salud (Health Connect)",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.smspush": {
+   "que": "Mensajes push de SMS",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.android.traceur": {
+   "que": "Trazas para desarrolladores",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.dsi.ant.service.socket": {
+   "que": "Radio ANT de accesorios deportivos",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "org.chromium.webview_shell": {
+   "que": "Visor de pruebas de Chromium",
+   "grupo": "Accesorios que una caja de tele no usa",
+   "mibox": "quitar",
+   "tv": "quitar",
+   "riesgo": "bajo"
+  },
+  "com.xiaomi.mitv.smartshare": {
+   "que": "Recibir la pantalla del movil (Miracast)",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_queda": "por el se envia la pantalla desde el movil"
+  },
+  "com.xiaomi.wfdsinkhelperservice": {
+   "que": "Ayudante de Miracast",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo",
+   "si_queda": "va con el envio de pantalla"
+  },
+  "com.xiaomi.mi_connect_service": {
+   "que": "Enviar desde moviles Xiaomi",
+   "grupo": "Enviar desde el movil",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.tv.assistant": {
+   "que": "Puente del asistente en Google TV",
+   "grupo": "Voz y asistente",
+   "mibox": "quitar",
+   "tv": "dejar",
+   "riesgo": "bajo"
+  },
+  "com.google.android.apps.tv.dreamx": {
+   "que": "Salvapantallas de Google TV",
+   "grupo": "Salvapantallas",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "es el salvapantallas; quitarlo sin poner otro antes deja la pantalla encendida"
+  },
+  "com.mitv.dream": {
+   "que": "Salvapantallas de Xiaomi",
+   "grupo": "Salvapantallas",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "es el salvapantallas; quitarlo sin poner otro antes deja la pantalla encendida"
+  },
+  "com.xiaomi.mitv.hyper.screensaver": {
+   "que": "Salvapantallas de Xiaomi, con anuncios (firmware chino)",
+   "grupo": "Salvapantallas",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "es el salvapantallas; quitarlo sin poner otro antes deja la pantalla encendida"
+  },
+  "com.netflix.tokenmanager": {
+   "que": "Inicio de sesion de Netflix",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "quitar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.netflix.partner.activation": {
+   "que": "Activacion de Netflix",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mstar.netflixobserver": {
+   "que": "Boton Netflix del mando",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.providers.drm": {
+   "que": "Proteccion de contenidos de MediaTek (la usa Netflix)",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.apps.nbu.smartconnect.tv": {
+   "que": "Ahorro de datos de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto",
+   "si_queda": "puede ser el dueno de la Wi-Fi guardada: al quitarlo se borraria"
+  },
+  "com.google.android.tv.axel": {
+   "que": "Infrarrojos: volumen y encendido con el mando",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "mediatek.factorymenu.ui": {
+   "que": "Menu de fabrica de MediaTek",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "no gasta; no hay que abrirlo"
+  },
+  "com.duokan.factorytest": {
+   "que": "Pruebas de fabrica de Xiaomi",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "no gasta; no hay que abrirlo"
+  },
+  "com.mediatek.wwtv.webview": {
+   "que": "Visor de paginas de MediaTek",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "no gasta"
+  },
+  "com.mstar.android.tv.disclaimercustomization": {
+   "que": "Aviso legal del primer arranque",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio",
+   "si_queda": "no gasta"
+  },
+  "com.spocky.projengmenu": {
+   "que": "Pantalla de inicio de otro autor (Projectivy)",
+   "grupo": "Tus apps",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "me.efesser.flauncher": {
+   "que": "Pantalla de inicio de otro autor (FLauncher)",
+   "grupo": "Tus apps",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.gathin.tvhome": {
+   "que": "Pantalla de inicio de otro autor (la de cleanyourtv)",
+   "grupo": "Tus apps",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "android.auto_generated_rro_product__": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "android.auto_generated_rro_vendor__": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.bluetoothmidiservice": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.cameraextensions": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.connectivity.resources": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.devicelockcontroller": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.documentsui": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.dynsystem": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.hotspot2.osulogin": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.inputmethod.latin": {
+   "que": "Teclado",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.intentresolver": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.localtransport": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.managedprovisioning": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.mitv.framework.rro": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.modulemetadata": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.mtp": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.musicfx": {
+   "que": "Pieza menor de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.nearby.halfsheet": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.networkstack": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.inprocess": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.permissionconfig": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.tethering": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.tethering.droidlogic": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.tethering.inprocess": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.networkstack.tethering.inprocess.droidlogic": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.packageinstaller": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.permissioncontroller": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.phone": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.contacts.auto_generated_rro_product__": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "medio"
+  },
+  "com.android.providers.downloads.ui": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "medio"
+  },
+  "com.android.providers.drm": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.media.module": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.providers.settings.auto_generated_rro_product__": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.rkpdapp": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.sdksandbox": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.server.telecom": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.settings": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.soundpicker": {
+   "que": "Pieza menor de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.frameworkpackagestubs": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.mdnsoffloadcmd": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.mdnsoffloadmanager": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.overlay.framework": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.overlay.networkstack": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.overlay.settingsprovider": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.settings.MiBoxGTVSettingsOverlay": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.settings.MiBoxGTVSettingsProviderOverlay": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.settings.gms.resoverlay": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.tv.settings.google.resoverlay": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.tv.settings.vendor.resoverlay": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.uwb.resources": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.virtualmachine.res": {
+   "que": "Pieza de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.wallpaper.livepicker": {
+   "que": "Pieza menor de Android",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.android.webview": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.wifi.dialog": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.android.wifi.resources": {
+   "que": "Pieza de Android",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.cltv.mal": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.dolby.android.audio.service": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droid.tv.mdnsoffloadmanager": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.droidlogic.droidlivetv": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.droidlivetvsettings": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.droidtvsettingsoverlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.googletv.settings": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.googletv.settings.resoverlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.mdnsoffload": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.systemui.overlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.tv.settings": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.tv.soundeffectsettings": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.tvinput": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.tvprovider.overlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.droidlogic.wifitetheringoverlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.apps.tv.launcherx": {
+   "que": "Pantalla de inicio",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.apps.tv.netoscope": {
+   "que": "Servicio de Google TV",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.boot.appsplashscreen": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.configupdater": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.gsf.login": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.leanback.ime": {
+   "que": "Teclado",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.leanbackkeyboard": {
+   "que": "Teclado",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.leanbacklauncher": {
+   "que": "Pantalla de inicio",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.modulemetadata": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.networkstack": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.networkstack.tethering.google": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.googlewebview": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.gtvsconfig": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.gtvsconfigx": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.overlay.gtvssettingsprovider": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.overlay.modules.ext.services": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.modules.modulemetadata.forframework": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.modules.permissioncontroller": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.overlay.modules.permissioncontroller.forframework": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.permissioncontroller": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.providers.media.module": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.safetycenter.resources": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.sdksandbox": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.tv.dfuservice": {
+   "que": "Servicio de Google TV",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.tv.overlay.wifi.resources": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.google.android.tv.remotecontrol.logging": {
+   "que": "Servicio de Google TV",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.tv.settings.energymodes.resoverlay": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.google.android.wifi.resources": {
+   "que": "Pieza de los servicios de Google",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mdnsoffload.droidlogic.overlay": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.mediatek.androidbox": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.mediatek.extservice": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.hotkey.dispatcher": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.network": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tis": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tv.agent": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tv.factory": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Android: piezas que no gastan (sin ganancia al quitarlas)",
+   "mibox": "dejar",
+   "tv": "dejar",
+   "riesgo": "medio"
+  },
+  "com.mediatek.tv.service": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tv.systemupdater": {
+   "que": "Pieza del chip o del fabricante de la placa",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tvinput": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.tvinputservice.arbitratorservice": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.wwtv.setupwizard": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mediatek.wwtv.tvcenter": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mi.bluetooth": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.ABUpdateStatus": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.livetv": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.livetv.ci_mediatek": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.overseaservice": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.setup": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.tvhome": {
+   "que": "Pantalla de inicio",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.mitv.upgrader": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.xiaomi.android.TV.audio": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.xiaomi.gtv.settings": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "proteger",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.xiaomi.mitv.scenemode": {
+   "que": "Pieza del sistema de Xiaomi",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  },
+  "com.xiaomi.mitv.tvplayer": {
+   "que": "Canales, antena o entradas HDMI de la tele",
+   "grupo": "Nucleo de Android: no se toca",
+   "mibox": "dejar",
+   "tv": "proteger",
+   "riesgo": "alto"
+  }
+ }
+}
